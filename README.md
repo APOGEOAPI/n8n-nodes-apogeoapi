@@ -32,26 +32,26 @@ Restart n8n and reload the editor.
 
 ## Credentials
 
-1. Create a free account at [apogeoapi.com](https://apogeoapi.com) — no credit card.
+1. Create an account at [apogeoapi.com](https://apogeoapi.com) and choose a plan.
 2. Copy your API key from the dashboard → **API Keys**.
 3. In n8n, create a new credential of type **ApogeoAPI** and paste your key.
 
-The free tier includes **1,000 requests/month** (countries + states). Paid plans unlock cities, IP geolocation, and live FX rates.
+Every plan starts with a **30-day free trial** (card required), then from $9/month, and includes cities, IP geolocation, and live FX rates.
 
 ---
 
 ## Operations
 
-| Operation | Description | Requires paid plan |
-|-----------|-------------|---------------------|
-| **Get Country** | Full country data by ISO-2 or ISO-3 code (name, capital, region, population, currency, flag, coordinates, **live USD exchange rate**) | No |
-| **List Countries** | All 250+ countries with filtering by region | No |
-| **Search Countries** | Find countries by name, region, currency, language | No |
-| **Get States** | States/provinces for a country | No |
-| **Get Cities** | 150,000+ cities with coordinates, population, state | Yes (Basic+) |
-| **Get Exchange Rate** | Live USD rate for 161 currencies (refreshed every 4h) | Yes (Basic+) |
-| **Geolocate IP** | Country, region, city, timezone, ISP from any IP | Yes (Basic+) |
-| **Global Search** | Fuzzy search across countries, cities, and currencies | No |
+| Operation | Description |
+|-----------|-------------|
+| **Get Country** | Full country data by ISO-2 or ISO-3 code (name, capital, region, population, currency, flag, coordinates, **live USD exchange rate**) |
+| **List Countries** | All 250+ countries with filtering by region |
+| **Search Countries** | Find countries by name, region, currency, language |
+| **Get States** | States/provinces for a country |
+| **Get Cities** | 150,000+ cities with coordinates, population, state |
+| **Get Exchange Rate** | Live USD rate for 161 currencies (refreshed every 4h) |
+| **Geolocate IP** | Country, region, city, timezone, ISP from any IP |
+| **Global Search** | Fuzzy search across countries, cities, and currencies |
 
 All operations return typed JSON — no mapping required.
 
